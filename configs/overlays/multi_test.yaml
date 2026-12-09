@@ -1,0 +1,4 @@
+eval_clips: configs/multi_clips.txt
+results_csv: results/multi_results.csv
+grounding:
+  prompts_file: configs/multi_clips.txt

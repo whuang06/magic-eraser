@@ -1,0 +1,11 @@
+# name                        prompt
+dog_on_soapbox                dog
+camel_on_drift-straight       camel
+blackswan_on_car-roundabout   black swan
+goat_on_kite-surf             goat
+libby_on_scooter-black        dog
+cows_on_paragliding-launch    cow
+parkour_on_bike-packing       person
+breakdance_on_india           person
+horsejump-high_on_gold-fish   horse
+car-shadow_on_lab-coat        car

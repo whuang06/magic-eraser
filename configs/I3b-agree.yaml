@@ -1,0 +1,34 @@
+version: I3b-agree
+runs_root: runs
+results_csv: results/results.csv
+eval_clips: configs/eval_clips.txt
+data:
+  frames: data/{clip}/frames
+  gt_masks: data/{clip}/gt_masks
+  gt_clean: data/{clip}/gt_clean
+  prompt: data/{clip}/prompt.json
+max_frames: 60
+max_height: 480
+video_fps: 12
+segmentation:
+  method: sam2
+  model: facebook/sam2.1-hiera-large
+  offload_video_to_cpu: true
+refine:
+  dilate_px: 2
+fill:
+  method: homography
+  features_kind: sift
+  n_features: 1000
+  ratio: 0.75
+  ransac_thresh: 5
+  min_inliers: 30
+  mask_margin: 0
+  window: 20
+  reduce: median
+  agree: 20
+  radius: 15
+  algorithm: telea
+evaluation:
+  boundary_tolerance: 0.008
+  region_dilation: 5

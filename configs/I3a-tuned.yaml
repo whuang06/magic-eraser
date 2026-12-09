@@ -1,0 +1,32 @@
+version: I3a-tuned
+runs_root: runs
+results_csv: results/results.csv
+eval_clips: configs/eval_clips.txt
+data:
+  frames: data/{clip}/frames
+  gt_masks: data/{clip}/gt_masks
+  gt_clean: data/{clip}/gt_clean
+  prompt: data/{clip}/prompt.json
+max_frames: 60
+max_height: 480
+video_fps: 12
+segmentation:
+  method: sam2
+  model: facebook/sam2.1-hiera-large
+  offload_video_to_cpu: true
+refine: {}
+fill:
+  method: flow
+  flow_dilate_px: 25
+  max_hops: 8
+  radius: 3
+  algorithm: telea
+  pyr_scale: 0.5
+  levels: 3
+  winsize: 9
+  iterations: 3
+  poly_n: 5
+  poly_sigma: 1.1
+evaluation:
+  boundary_tolerance: 0.008
+  region_dilation: 5

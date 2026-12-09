@@ -1,0 +1,4 @@
+runs_root: runs/fill_only
+results_csv: results/fill_results.csv
+segmentation:
+  method: oracle

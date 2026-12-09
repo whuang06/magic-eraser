@@ -1,0 +1,16 @@
+numpy
+opencv-contrib-python-headless<5
+pyyaml
+torch
+torchvision
+git+https://github.com/facebookresearch/sam2.git
+huggingface_hub
+scikit-image
+lpips
+scipy
+pillow
+transformers
+diffusers
+accelerate
+peft
+gradio

@@ -1,0 +1,43 @@
+version: I3c-tuned
+runs_root: runs
+results_csv: results/results.csv
+eval_clips: configs/eval_clips.txt
+data:
+  frames: data/{clip}/frames
+  gt_masks: data/{clip}/gt_masks
+  gt_clean: data/{clip}/gt_clean
+  prompt: data/{clip}/prompt.json
+max_frames: 60
+max_height: 480
+video_fps: 12
+segmentation:
+  method: sam2
+  model: facebook/sam2.1-hiera-large
+  offload_video_to_cpu: true
+refine: {}
+fill:
+  method: diffusion
+  propagation:
+    features_kind: sift
+    mask_margin: 0
+    method: homography
+    min_inliers: 30
+    n_features: 1000
+    ransac_thresh: 5
+    ratio: 0.75
+    reduce: median
+    window: 20
+  prompt: background
+  strength: 1.0
+  steps: 8
+  guidance: 1.0
+  seed: 0
+  mask_grow: 4
+  mask_shape: box
+  negative: ''
+  temporal: false
+  radius: 3
+  algorithm: telea
+evaluation:
+  boundary_tolerance: 0.008
+  region_dilation: 5

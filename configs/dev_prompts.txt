@@ -1,0 +1,12 @@
+# name                          prompt
+flamingo_on_surf                flamingo
+elephant_on_car-turn            elephant
+lucia_on_hockey                 person
+rhino_on_bus                    rhino
+bear_on_kite-walk               bear
+dogs-scale_on_rallye            scale
+drift-turn_on_miami-surf        car
+stroller_on_dancing             stroller
+tennis_on_crossing              person
+longboard_on_koala              backpack
+breakdance-flare_on_bmx-bumps   person

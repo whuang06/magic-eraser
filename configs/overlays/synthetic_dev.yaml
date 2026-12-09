@@ -1,0 +1,4 @@
+eval_clips: configs/dev_clips.txt
+results_csv: results/dev_results.csv
+grounding:
+  prompts_file: configs/dev_prompts.txt

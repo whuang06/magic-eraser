@@ -1,0 +1,15 @@
+data/
+runs/
+results/
+weights/
+DAVIS/
+third_party/
+logs/
+*.zip
+*.mp4
+*.pt
+*.pth
+__pycache__/
+*.pyc
+.venv*/
+.DS_Store

@@ -1,0 +1,13 @@
+# Pasted dev set: built like the test set from DAVIS 2017 train videos; the last 6 are fast-moving objects.
+# name                        object_clip      object_id  background_clip
+flamingo_on_surf              flamingo         1          surf
+elephant_on_car-turn          elephant         1          car-turn
+lucia_on_hockey               lucia            1          hockey
+rhino_on_bus                  rhino            1          bus
+bear_on_kite-walk             bear             1          kite-walk
+dogs-scale_on_rallye          dogs-scale       4          rallye
+drift-turn_on_miami-surf      drift-turn       1          miami-surf
+stroller_on_dancing           stroller         2          dancing
+tennis_on_crossing            tennis           1          crossing
+longboard_on_koala            longboard        1          koala
+breakdance-flare_on_bmx-bumps breakdance-flare 1          bmx-bumps

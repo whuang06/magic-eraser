@@ -1,0 +1,7 @@
+# Multi-object test set (I6): DAVIS 2017 val videos; ground truth = union of the listed objects.
+# name           davis_clip  object_ids  prompt
+multi_pigs       pigs        1,2,3       pigs
+multi_gold-fish  gold-fish   1,2,3,4,5   all the goldfish
+multi_india      india       1,2,3       women
+multi_judo       judo        1,2         judo fighters
+multi_loading    loading     1,3         men
